@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- tecla -->
+    <path android:fillColor="#E8EBEF" android:pathData="M31,38h26a4,4 0,0 1,4 4v26a4,4 0,0 1,-4 4h-26a4,4 0,0 1,-4 -4v-26a4,4 0,0 1,4 -4z"/>
+    <!-- direcional na tecla -->
+    <path android:fillColor="#14171C" android:pathData="M41,45h6v7h7v6h-7v7h-6v-7h-7v-6h7z"/>
+    <!-- mouse -->
+    <path android:fillColor="#FFB224" android:pathData="M73,38a8,8 0,0 1,8 8v18a8,8 0,0 1,-16 0v-18a8,8 0,0 1,8 -8z"/>
+    <path android:fillColor="#14171C" android:pathData="M72,43h2v8h-2z"/>
+</vector>

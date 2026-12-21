@@ -1,0 +1,8 @@
+# saída da compilação
+app/build/
+*.apk
+*.idsig
+
+# chave de assinatura: nunca publicar
+*.jks
+*.keystore
