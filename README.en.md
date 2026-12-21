@@ -14,6 +14,8 @@
   <img src="docs/img/demo.gif" width="760" alt="Demo: keys and mouse lighting up controller buttons in on-foot, car and plane modes">
 </p>
 
+<p align="center"><sub>🎬 Video: <a href="docs/video/demo-horizontal.mp4">landscape</a> · <a href="docs/video/demo-vertical.mp4">vertical (phone)</a></sub></p>
+
 TecladoPad is an Android app that makes your phone show up on the TV as a **Bluetooth controller**. Plug a keyboard and mouse into the phone through OTG: every key becomes a controller button and the mouse becomes the camera stick.
 
 ```

@@ -22,6 +22,8 @@
   <img src="docs/img/demo.gif" width="760" alt="Demonstração: teclas e mouse acendendo os botões do controle nos modos a pé, carro e avião">
 </p>
 
+<p align="center"><sub>🎬 Vídeo: <a href="docs/video/demo-horizontal.mp4">horizontal</a> · <a href="docs/video/demo-vertical.mp4">vertical (celular)</a></sub></p>
+
 O TecladoPad é um app Android que faz o celular aparecer para a TV como um **controle Bluetooth**. Você liga um teclado e um mouse no celular pelo cabo OTG, e cada tecla vira um botão do controle. O mouse vira a câmera.
 
 ```
